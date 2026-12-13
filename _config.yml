@@ -9,10 +9,10 @@ last_name: Zhang
 contact_note: >
   Feel free to reach out via email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Zhenyuan Zhang (HKUST AIS Ph.D. student) — personal academic website. Research on AI agents, agent memory, motion generation, embodied AI, and VLA, supervised by Prof. Yike Guo.
+  Zhenyuan Zhang (HKUST AIS Ph.D. student) — personal academic website. Research on agent memory and memory-augmented AI agents, supervised by Prof. Yike Guo and Prof. Wei Xue.
 footer_text: >
 footer_quote: "Stay curious — be better."
-keywords: Zhenyuan Zhang, HKUST, AI Agents, Agent Memory, Embodied AI, VLA, Motion Generation, Image Restoration # add your own keywords or leave empty
+keywords: Zhenyuan Zhang, HKUST, Agent Memory, Memory-Augmented Agents, AI Agents, Long-Term Memory # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: prof_pic.jpg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 

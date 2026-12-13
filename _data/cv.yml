@@ -88,8 +88,4 @@ cv:
     Interests:
       - name: Agent Memory
         icon: fa-solid fa-brain
-        keywords: "Memory-Augmented Agents, Long-Term Memory, Retrieval-Augmented Generation, Continual Learning"
-
-      - name: Embodied AI
-        icon: fa-solid fa-robot
-        keywords: "Motion Generation, VLA, World Models, Robot Learning"
+        keywords: "Memory-Augmented Agents, Long-Term Memory, Memory Compression & Retrieval, Continual Learning"
